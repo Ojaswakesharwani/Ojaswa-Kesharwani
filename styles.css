@@ -576,6 +576,24 @@ a {
   line-height: 1.5;
 }
 
+.deliverable-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: 8px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+
+.deliverable-strip strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+
 .project-links {
   margin-top: auto;
   padding-top: 0.75rem;
@@ -701,6 +719,10 @@ a {
 }
 
 @media (max-width: 820px) {
+  .hero {
+    padding: 3.75rem 0 3rem;
+  }
+
   .work-grid,
   .bento-grid,
   .ai-showcase-grid {
@@ -711,8 +733,26 @@ a {
     grid-column: span 1;
   }
 
+  .browser-frame img,
+  .desktop-shot img,
+  .ai-frame img {
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+
+  .dual-device-stage {
+    padding: 1rem 1rem 0;
+    min-height: auto;
+  }
+
   .phone-shot {
     display: none;
+  }
+
+  .sdk-diagram {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 180px;
   }
 
   .nav a:not(.nav-cta) {
