@@ -3,142 +3,266 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Ojaswa Kesharwani — Native Android Developer specializing in Kotlin, Jetpack Compose, Firebase, REST APIs, debugging and app maintenance." />
-  <meta name="theme-color" content="#07110e" />
-  <title>Ojaswa Kesharwani — Native Android Developer</title>
+  <meta name="description" content="Ojaswa Kesharwani — Mobile Apps, Websites, Custom CRMs, and Studio-Grade AI Product Ads." />
+  <meta name="theme-color" content="#FAFAFA" />
+  <title>Ojaswa Kesharwani — Apps. Websites. AI Ads.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
-  <div class="cursor-glow" aria-hidden="true"></div>
-
   <header class="site-header">
-    <a href="#top" class="brand" aria-label="Ojaswa Kesharwani home">
-      <span class="brand-mark">O</span>
-      <span class="brand-name">OJASWA<span>.</span></span>
-    </a>
-    <nav class="nav" aria-label="Primary navigation">
-      <a href="#work">Work</a>
-      <a href="#services">Services</a>
-      <a href="#stack">Stack</a>
-      <a href="#contact" class="nav-cta">Start a project <span>↗</span></a>
-    </nav>
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Ojaswa Kesharwani home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Ojaswa Kesharwani</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#contact" class="nav-cta">Start a Project ↗</a>
+      </nav>
+    </div>
   </header>
 
   <main id="top">
-    <section class="hero section-shell">
-      <div class="hero-copy">
-        <div class="eyebrow reveal"><span class="status-dot"></span> AVAILABLE FOR ANDROID PROJECTS</div>
-        <p class="kicker reveal">NATIVE ANDROID / KOTLIN / PRODUCT ENGINEERING</p>
-        <h1 class="reveal">Fix.<br /><span>Improve.</span><br />Ship.</h1>
-        <p class="hero-text reveal">I build, debug and improve Android applications for startups and software teams — with Kotlin, Compose, Firebase and REST APIs.</p>
-        <div class="hero-actions reveal">
-          <a href="#work" class="button button-primary">See selected work <span>↓</span></a>
-          <a href="#contact" class="button button-ghost">Let's talk <span>↗</span></a>
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-eyebrow reveal">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>AVAILABLE FOR ROLES · CONTRACTS · FREELANCE</span>
+      </div>
+
+      <h1 class="hero-title reveal">Apps. Websites. AI Ads.</h1>
+
+      <p class="hero-sub reveal">
+        I engineer fast mobile apps, conversion-driven web platforms, custom CRMs, and studio-grade AI product visuals.
+      </p>
+
+      <div class="hero-actions reveal">
+        <a href="#work" class="btn btn-primary magnetic">Explore Work ↓</a>
+        <a href="#contact" class="btn btn-secondary magnetic">Hire / Start a Project ↗</a>
+      </div>
+
+      <div class="hero-contact-bar reveal">
+        <button type="button" class="copy-pill" data-copy="buildwithojaswa@gmail.com" aria-label="Copy email address buildwithojaswa@gmail.com">
+          <span class="pill-label">buildwithojaswa@gmail.com</span>
+          <span class="pill-action" aria-live="polite">Copy</span>
+        </button>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/ojaswa-kesharwani-b2435927b/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/Ojaswakesharwani" target="_blank" rel="noreferrer">GitHub ↗</a>
         </div>
-        <div class="hero-meta reveal">
-          <div><span>FOCUS</span><strong>Existing apps + feature sprints</strong></div>
-          <div><span>STACK</span><strong>Kotlin · Compose · Firebase · APIs</strong></div>
+      </div>
+    </section>
+
+    <div class="hairline-divider"></div>
+
+    <!-- Selected Work Showcase -->
+    <section id="work" class="section container">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-kicker">SELECTED WORK</span>
+          <h2>Proof in production.</h2>
+        </div>
+        <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+          <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="web">Live Web</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="mobile">Mobile &amp; SDKs</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="ai">AI Product Ads</button>
         </div>
       </div>
 
-      <div class="hero-stage" aria-label="Interactive 3D Android illustration">
-        <canvas id="hero-canvas"></canvas>
-        <div class="stage-label stage-label-top">ANDROID / 01</div>
-        <div class="stage-label stage-label-bottom">BUILD SYSTEM ONLINE</div>
-        <div class="floating-card card-api">API <strong>CONNECTED</strong><span>200 OK</span></div>
-        <div class="floating-card card-fix">FIX <strong>ROOT CAUSE</strong><span>→ minimal change</span></div>
-        <div class="floating-card card-build">BUILD <strong>RELEASE</strong><span>AAB / PLAY</span></div>
-      </div>
-    </section>
-
-    <section class="ticker" aria-label="Technologies">
-      <div class="ticker-track">
-        <span>KOTLIN</span><i>✦</i><span>JETPACK COMPOSE</span><i>✦</i><span>FIREBASE</span><i>✦</i><span>RETROFIT</span><i>✦</i><span>MVVM</span><i>✦</i><span>GRADLE</span><i>✦</i><span>REST APIs</span><i>✦</i><span>GIT</span><i>✦</i>
-        <span>KOTLIN</span><i>✦</i><span>JETPACK COMPOSE</span><i>✦</i><span>FIREBASE</span><i>✦</i><span>RETROFIT</span><i>✦</i><span>MVVM</span><i>✦</i><span>GRADLE</span><i>✦</i><span>REST APIs</span><i>✦</i><span>GIT</span><i>✦</i>
-      </div>
-    </section>
-
-    <section id="services" class="section-shell section-block">
-      <div class="section-heading reveal">
-        <p class="section-index">01 / SERVICES</p>
-        <h2>Android work that<br /><em>moves the product.</em></h2>
-        <p>Clear scope. Fast feedback. Practical implementation inside the codebase you already have.</p>
-      </div>
-
-      <div class="service-grid">
-        <article class="service-card reveal"><span>01</span><h3>Bug Fixing</h3><p>Crash diagnosis, broken flows, UI bugs, runtime issues and hard-to-reproduce Android problems.</p><div class="service-foot">ROOT CAUSE → FIX → TEST</div></article>
-        <article class="service-card reveal"><span>02</span><h3>API + Firebase</h3><p>Retrofit, REST APIs, authentication, Firestore, FCM and the integration work connecting app and backend.</p><div class="service-foot">APP ↔ API ↔ DATA</div></article>
-        <article class="service-card reveal"><span>03</span><h3>Feature Sprints</h3><p>New screens and focused features implemented inside an existing Android architecture without unnecessary rewrites.</p><div class="service-foot">DESIGN → CODE → SHIP</div></article>
-        <article class="service-card reveal"><span>04</span><h3>Build + Release</h3><p>Gradle, dependency, build and Play Store release support when the project is ready to ship but the pipeline is not.</p><div class="service-foot">BUILD → VERIFY → RELEASE</div></article>
-      </div>
-    </section>
-
-    <section id="work" class="section-shell section-block work-section">
-      <div class="section-heading reveal">
-        <p class="section-index">02 / SELECTED WORK</p>
-        <h2>Proof over<br /><em>promises.</em></h2>
-        <p>A few projects that show the range: product apps, reusable Android components and on-device ML.</p>
-      </div>
-
-      <div class="project-list">
-        <article class="project project-featured reveal">
-          <div class="project-visual project-market">
-            <div class="mock-window"><span></span><span></span><span></span><div class="mock-ui"><b>POULTRY</b><small>MARKET</small><div class="mock-cards"><div></div><div></div><div></div></div></div></div>
+      <div class="work-grid">
+        <!-- Project 1: PoultryWala -->
+        <article class="project-card project-wide reveal" data-category="web mobile">
+          <div class="project-media browser-frame">
+            <div class="browser-bar">
+              <span></span><span></span><span></span>
+              <small>poultrywala.in</small>
+            </div>
+            <img src="./assets/projects/poultrywala-web.png" alt="PoultryWala live web platform" loading="lazy" />
           </div>
-          <div class="project-copy"><p class="project-tag">B2B / ANDROID PRODUCT</p><h3>PoultryWala</h3><p>A product-focused marketplace ecosystem with Android flows around authentication, trader profiles, orders and backend integration.</p><div class="chip-row"><span>Kotlin</span><span>Android</span><span>REST API</span><span>Retrofit</span></div><a href="https://github.com/Ojaswakesharwani/PoultaryWala" target="_blank" rel="noreferrer" class="text-link">Explore repository <span>↗</span></a></div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag">Web Platform &amp; B2B Android</span>
+              <span class="stack-line">Kotlin · Android · REST API</span>
+            </div>
+            <h3>PoultryWala</h3>
+            <p>B2B poultry marketplace with live web platform, trader profiles, and Android order flows.</p>
+            <div class="project-links">
+              <a href="https://www.poultrywala.in/" target="_blank" rel="noreferrer" class="link-btn">Live Website ↗</a>
+              <a href="https://play.google.com/store/apps/details?id=com.ojaswa.poultrywala" target="_blank" rel="noreferrer" class="link-btn">Play Store ↗</a>
+              <a href="https://play.google.com/store/apps/details?id=com.ninjafarm.poultarywala_contarctor" target="_blank" rel="noreferrer" class="link-btn">Contractor App ↗</a>
+              <a href="https://github.com/Ojaswakesharwani/PoultaryWala" target="_blank" rel="noreferrer" class="link-btn">GitHub ↗</a>
+            </div>
+          </div>
         </article>
 
-        <article class="project reveal">
-          <div class="project-visual project-face"><div class="scan-ring"></div><div class="face-grid"></div><span>ON-DEVICE</span><strong>FACEAUTH</strong><small>TFLITE / IDENTITY</small></div>
-          <div class="project-copy"><p class="project-tag">ANDROID / ML / SDK</p><h3>FaceAuth</h3><p>On-device face verification workflow using TFLite, packaged as an Android library with an integration-oriented flow.</p><div class="chip-row"><span>Kotlin</span><span>TFLite</span><span>Android SDK</span></div><a href="https://github.com/Ojaswakesharwani/FaceAuthLibProject" target="_blank" rel="noreferrer" class="text-link">Explore repository <span>↗</span></a></div>
+        <!-- Project 2: Buddy In Hills -->
+        <article class="project-card project-wide reveal" data-category="web">
+          <div class="project-media dual-device-stage">
+            <div class="browser-frame desktop-shot">
+              <div class="browser-bar">
+                <span></span><span></span><span></span>
+                <small>buddyinhills.com</small>
+              </div>
+              <img src="./assets/projects/buddyinhills-desktop.png" alt="Buddy In Hills desktop booking website" loading="lazy" />
+            </div>
+            <div class="phone-frame mobile-shot">
+              <img src="./assets/projects/buddyinhills-mobile.png" alt="Buddy In Hills mobile booking view" loading="lazy" />
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag">Live Travel &amp; Booking</span>
+              <span class="stack-line">Web Platform · Responsive UI</span>
+            </div>
+            <h3>Buddy In Hills</h3>
+            <p>High-converting Himalayan travel and stay booking platform engineered for desktop and mobile.</p>
+            <div class="project-links">
+              <a href="https://buddyinhills.com/" target="_blank" rel="noreferrer" class="link-btn">Live Website ↗</a>
+            </div>
+          </div>
         </article>
 
-        <article class="project reveal">
-          <div class="project-visual project-banner"><div class="banner-phone"></div><div class="banner-dots">● ● ●</div><span>AUTO</span><strong>BANNERFLOW</strong><small>VIEWPAGER2 / COIL</small></div>
-          <div class="project-copy"><p class="project-tag">OPEN SOURCE / ANDROID LIBRARY</p><h3>BannerFlow Android</h3><p>A reusable banner carousel with auto-scroll, animations, indicators and ViewPager2 support.</p><div class="chip-row"><span>Kotlin</span><span>ViewPager2</span><span>Coil</span></div><a href="https://github.com/Ojaswakesharwani/BannerFlow-Android" target="_blank" rel="noreferrer" class="text-link">Explore repository <span>↗</span></a></div>
+        <!-- Project 3: FaceAuth TFLite -->
+        <article class="project-card reveal" data-category="mobile">
+          <div class="project-media sdk-diagram" aria-hidden="true">
+            <div class="diagram-node">CameraX Frame</div>
+            <div class="diagram-arrow">→</div>
+            <div class="diagram-node is-core">TFLite Embedder</div>
+            <div class="diagram-arrow">→</div>
+            <div class="diagram-node">Cosine Match</div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag">On-Device ML SDK</span>
+              <span class="stack-line">Kotlin · TFLite · CameraX</span>
+            </div>
+            <h3>FaceAuth TFLite</h3>
+            <p>Offline-first Android face verification SDK with real-time CameraX inference.</p>
+            <div class="project-links">
+              <a href="https://github.com/Ojaswakesharwani/FaceAuthLibProject" target="_blank" rel="noreferrer" class="link-btn">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: BannerFlow ViewPager2 -->
+        <article class="project-card reveal" data-category="mobile">
+          <div class="project-media carousel-preview" aria-hidden="true">
+            <div class="carousel-track">
+              <div class="carousel-slide"></div>
+              <div class="carousel-slide is-center"><span>AUTO-SCROLL</span></div>
+              <div class="carousel-slide"></div>
+            </div>
+            <div class="carousel-dots"><i></i><i class="is-active"></i><i></i></div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag">Open-Source Library</span>
+              <span class="stack-line">Kotlin · ViewPager2 · Coil</span>
+            </div>
+            <h3>BannerFlow ViewPager2</h3>
+            <p>Drop-in Android banner carousel with smooth auto-scroll, indicators, and Coil loading.</p>
+            <div class="project-links">
+              <a href="https://github.com/Ojaswakesharwani/BannerFlow-Android" target="_blank" rel="noreferrer" class="link-btn">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5: AI Product Ads & Creative Showcase -->
+        <article class="project-card project-wide reveal" data-category="ai">
+          <div class="project-media ai-showcase-grid">
+            <figure class="ai-frame">
+              <img src="./assets/projects/ai-ad-watch.png" alt="Studio AI commercial product visual of luxury smartwatch" loading="lazy" />
+              <figcaption>AI Studio Creative</figcaption>
+            </figure>
+            <figure class="ai-frame">
+              <img src="./assets/projects/ai-ad-serum.png" alt="Studio AI commercial product visual of skincare serum bottle" loading="lazy" />
+              <figcaption>AI Studio Creative</figcaption>
+            </figure>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag">AI Studio Creative</span>
+              <span class="stack-line">Commercial Visuals · D2C Ads</span>
+            </div>
+            <h3>AI Product Ads</h3>
+            <p>High-contrast studio product visuals and scroll-stopping ad creatives for modern brands.</p>
+            <div class="project-links">
+              <a href="#contact" class="link-btn">Book Ad Creative ↗</a>
+            </div>
+          </div>
         </article>
       </div>
     </section>
 
-    <section id="stack" class="section-shell section-block stack-section">
-      <div class="section-heading reveal"><p class="section-index">03 / STACK</p><h2>Tools I use to<br /><em>ship the work.</em></h2></div>
-      <div class="stack-layout">
-        <div class="stack-orbit reveal"><div class="orbit orbit-1"></div><div class="orbit orbit-2"></div><div class="orbit-dot dot-1"></div><div class="orbit-dot dot-2"></div><div class="orbit-core">ANDROID</div></div>
-        <div class="stack-list">
-          <div class="stack-row reveal"><span>01</span><b>Android</b><small>SDK · Compose · XML · Material 3</small></div>
-          <div class="stack-row reveal"><span>02</span><b>Architecture</b><small>MVVM · Coroutines · Flow · DI</small></div>
-          <div class="stack-row reveal"><span>03</span><b>Networking</b><small>Retrofit · REST APIs · JSON</small></div>
-          <div class="stack-row reveal"><span>04</span><b>Backend Services</b><small>Firebase · FCM · Auth</small></div>
-          <div class="stack-row reveal"><span>05</span><b>Delivery</b><small>Gradle · Git · Play Store</small></div>
+    <div class="hairline-divider"></div>
+
+    <!-- 4-Pillar Bento Services -->
+    <section id="services" class="section container">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-kicker">CAPABILITIES</span>
+          <h2>Four ways I ship.</h2>
         </div>
       </div>
-    </section>
 
-    <section class="section-shell section-block ai-section">
-      <div class="ai-panel reveal">
-        <div class="ai-copy"><p class="section-index">04 / AI-ASSISTED WORKFLOW</p><h2>AI is my<br /><em>multiplier.</em></h2><p>I use AI for research, debugging, boilerplate, test generation, refactoring and documentation — then validate the code and behavior myself.</p><a href="#contact" class="text-link">See how I work <span>↗</span></a></div>
-        <div class="ai-console" aria-hidden="true"><div class="console-line"><span>01</span><b>inspect</b><i>logcat + codebase</i></div><div class="console-line"><span>02</span><b>reason</b><i>root cause + edge cases</i></div><div class="console-line"><span>03</span><b>build</b><i>smallest reliable change</i></div><div class="console-line"><span>04</span><b>verify</b><i>test + review + ship</i></div><div class="console-cursor"></div></div>
+      <div class="bento-grid">
+        <article class="bento-card reveal">
+          <span class="bento-index">01</span>
+          <h3>Mobile Apps (Native &amp; Hybrid)</h3>
+          <p>Kotlin, Jetpack Compose, KMP &amp; Firebase—shipped cleanly to the Play Store.</p>
+        </article>
+
+        <article class="bento-card reveal">
+          <span class="bento-index">02</span>
+          <h3>Websites &amp; Custom CRMs</h3>
+          <p>High-speed D2C storefronts, booking platforms, and outreach dashboards.</p>
+        </article>
+
+        <article class="bento-card reveal">
+          <span class="bento-index">03</span>
+          <h3>AI Product Ads</h3>
+          <p>Studio-quality commercial visuals and scroll-stopping ad creatives for brands.</p>
+        </article>
+
+        <article class="bento-card reveal">
+          <span class="bento-index">04</span>
+          <h3>Product Sprints &amp; Fixes</h3>
+          <p>Rapid MVPs, API integrations, and root-cause debugging inside existing codebases.</p>
+        </article>
       </div>
     </section>
 
-    <section id="contact" class="section-shell contact-section">
-      <div class="contact-inner reveal">
-        <p class="section-index">05 / CONTACT</p>
-        <h2>Have an Android<br /><em>problem to solve?</em></h2>
-        <p>Bug, feature, API integration, build issue or maintenance work — start with a small, clearly scoped task.</p>
-        <div class="contact-actions"><a class="button button-primary" href="mailto:ojaswakesharwani@gmail.com?subject=Android%20Project%20Inquiry">Email me <span>↗</span></a><a class="button button-ghost" href="https://www.linkedin.com/in/ojaswa-kesharwani-b2435927b/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a class="button button-ghost" href="https://github.com/Ojaswakesharwani" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div>
+    <div class="hairline-divider"></div>
+
+    <!-- Footer CTA -->
+    <section id="contact" class="section container footer-cta">
+      <div class="cta-box reveal">
+        <span class="section-kicker">LET'S BUILD</span>
+        <h2>Have something to build?</h2>
+        <div class="cta-actions">
+          <a href="mailto:buildwithojaswa@gmail.com?subject=Project%20Inquiry" class="btn btn-primary magnetic">buildwithojaswa@gmail.com ↗</a>
+          <button type="button" class="btn btn-secondary copy-pill" data-copy="buildwithojaswa@gmail.com">
+            <span class="pill-action" aria-live="polite">Copy Email</span>
+          </button>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/Ojaswakesharwani" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/ojaswa-kesharwani-b2435927b/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer section-shell"><span>© <span id="year"></span> Ojaswa Kesharwani</span><span>NATIVE ANDROID / PRACTICAL SOFTWARE</span></footer>
+  <footer class="site-footer container">
+    <span>© <span id="year"></span> Ojaswa Kesharwani</span>
+    <span>SWISS STUDIO · BUILT FOR SPEED</span>
+  </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
-  <script type="module" src="app.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
